@@ -34,7 +34,7 @@ course_groups:
     title: "CS 534 - Machine Learning"
     description: "Foundations and advanced topics in machine learning and its applications."
     level: "graduate"
-    semesters: ["Fall 2023", "Fall 2018", "Fall 2017", "Spring 2017"]
+    semesters: ["Fall 2026", "Fall 2023", "Fall 2018", "Fall 2017", "Spring 2017"]
   - id: "CS 554"
     title: "CS 554 - Advanced database systems"
     description: "Diving into database internals, query optimization, and modern database paradigms."
